@@ -6,12 +6,24 @@
 <atom:link href="https://jacob-tate.github.io/securitynow-archive/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every episode of Security Now with Steve Gibson and Leo Laporte, built from grc.com, with each episode's Picture of the Week. Unofficial.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 17 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 24 Nov 2026 00:00:00 GMT</lastBuildDate>
 <itunes:author>Steve Gibson, Leo Laporte</itunes:author>
 <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/a1/be/2b/a1be2b5b-416d-eb8b-f008-dbf8f4dad378/mza_13520720204623959175.jpg/1400x1400bb.jpg"/>
 <image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/a1/be/2b/a1be2b5b-416d-eb8b-f008-dbf8f4dad378/mza_13520720204623959175.jpg/1400x1400bb.jpg</url><title>Security Now (Full Archive)</title><link>https://www.grc.com/securitynow.htm</link></image>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
+<item>
+<title>SN 1106: ARTEX</title>
+<guid isPermaLink="false">grc-sn-1106</guid>
+<pubDate>Wed, 25 Nov 2026 03:00:00 +0000</pubDate>
+<link>https://www.grc.com/securitynow.htm#1106</link>
+<description>&lt;p&gt;&lt;img src=&quot;https://jacob-tate.github.io/securitynow-archive/images/sn-1106.jpg&quot; alt=&quot;Picture of the Week&quot;/&gt;&lt;/p&gt;&lt;p&gt;• An overview of the past several weeks of widespread outages. • The “Reverse Engineer Anything” craze hits a road bump. • Quad9 withdraws its DNS service from France. What&amp;apos;s next. • California sues OpenAI over Hugging Face and more. • More critical vulnerabilities in Synology. • PHP vulnerabilities, round two. • Google and Anthropic reduce their disclosure windows. • A listener uses Mythos, discovers unexpected bugs. • SpinRite is booting on 97 different UEFI PCs. • ARTEX - The inevitable happened, and it&amp;apos;s bad.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.grc.com/sn/sn-1106-notes.pdf&quot;&gt;Show notes&lt;/a&gt;&lt;/p&gt;</description>
+<enclosure url="https://media.grc.com/sn/sn-1106.mp3" length="73000000" type="audio/mpeg"/>
+<itunes:episode>1106</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:duration>9180</itunes:duration>
+<itunes:image href="https://jacob-tate.github.io/securitynow-archive/images/sn-1106.jpg"/>
+</item>
 <item>
 <title>SN 1105: Formal Code Verification</title>
 <guid isPermaLink="false">grc-sn-1105</guid>

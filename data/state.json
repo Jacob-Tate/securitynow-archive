@@ -12099,6 +12099,17 @@
    "audioBytes": 68000000,
    "notesUrl": "https://www.grc.com/sn/sn-1105-notes.pdf",
    "transcriptUrl": "https://www.grc.com/sn/sn-1105.htm"
+  },
+  "1106": {
+   "number": 1106,
+   "title": "ARTEX",
+   "description": "• An overview of the past several weeks of widespread outages. • The “Reverse Engineer Anything” craze hits a road bump. • Quad9 withdraws its DNS service from France. What's next. • California sues OpenAI over Hugging Face and more. • More critical vulnerabilities in Synology. • PHP vulnerabilities, round two. • Google and Anthropic reduce their disclosure windows. • A listener uses Mythos, discovers unexpected bugs. • SpinRite is booting on 97 different UEFI PCs. • ARTEX - The inevitable happened, and it's bad.",
+   "recordedOn": "2026-11-24",
+   "minutes": 153,
+   "audioUrl": "https://media.grc.com/sn/sn-1106.mp3",
+   "audioBytes": 73000000,
+   "notesUrl": "https://www.grc.com/sn/sn-1106-notes.pdf",
+   "transcriptUrl": null
   }
  },
  "pictures": {
@@ -14737,6 +14748,10 @@
   "1105": {
    "file": "sn-1105.jpg",
    "checkedAt": "2026-11-25T21:44:02.396Z"
+  },
+  "1106": {
+   "file": "sn-1106.jpg",
+   "checkedAt": "2026-12-03T15:05:37.704Z"
   }
  },
  "scrapedYears": [
